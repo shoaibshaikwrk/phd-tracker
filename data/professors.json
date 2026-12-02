@@ -9490,7 +9490,7 @@
     "name": "Yujia Zheng 0001",
     "company": "Univ. of Illinois at Urbana-Champaign",
     "location": "US",
-    "url": "https://stat.illinois.edu/directory/profile/yujiaz",
+    "url": "https://yjzheng.com",
     "tags": [
       "ml_broad",
       "applied_ml",
@@ -10155,6 +10155,21 @@
     "note": ""
   },
   {
+    "id": "prof_csr_zhen_tan_0001",
+    "name": "Zhen Tan 0001",
+    "company": "Stevens Institute of Technology",
+    "location": "US",
+    "url": "https://zhen-tan-dmml.github.io",
+    "tags": [
+      "ml_broad",
+      "llm_nlp",
+      "applied_ml"
+    ],
+    "score": 5.0,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
     "id": "prof_csr_aditya_akella",
     "name": "Aditya Akella",
     "company": "University of Texas at Austin",
@@ -10277,21 +10292,6 @@
     "tags": [
       "ml_broad",
       "applied_ml"
-    ],
-    "score": 4.9,
-    "source": "CSRankings",
-    "note": ""
-  },
-  {
-    "id": "prof_csr_hao_zhou",
-    "name": "Hao Zhou",
-    "company": "University of Texas at Dallas",
-    "location": "US",
-    "url": "https://hzhou3.github.io",
-    "tags": [
-      "ml_broad",
-      "applied_ml",
-      "llm_nlp"
     ],
     "score": 4.9,
     "source": "CSRankings",
@@ -11386,6 +11386,20 @@
     "url": "http://davis.wpi.edu/dsrg/MEMBERS/rundenst",
     "tags": [
       "ml_systems",
+      "ml_broad",
+      "applied_ml"
+    ],
+    "score": 4.5,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
+    "id": "prof_csr_jerry_yao_chieh_hu",
+    "name": "Jerry Yao-Chieh Hu",
+    "company": "Vanderbilt University",
+    "location": "US",
+    "url": "https://jerryhu.page",
+    "tags": [
       "ml_broad",
       "applied_ml"
     ],
@@ -20949,6 +20963,20 @@
     "note": ""
   },
   {
+    "id": "prof_csr_ge_liu",
+    "name": "Ge Liu",
+    "company": "Univ. of Illinois at Urbana-Champaign",
+    "location": "US",
+    "url": "https://geliu.web.illinois.edu",
+    "tags": [
+      "ml_broad",
+      "applied_ml"
+    ],
+    "score": 2.6,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
     "id": "prof_csr_george_atia",
     "name": "George Atia",
     "company": "University of Central Florida",
@@ -24137,6 +24165,20 @@
     "location": "US",
     "url": "https://web.cs.ucdavis.edu/~mitrovic",
     "tags": [
+      "ml_broad"
+    ],
+    "score": 2.3,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
+    "id": "prof_csr_suryansh_kumar_0001",
+    "name": "Suryansh Kumar 0001",
+    "company": "Texas A&M University",
+    "location": "US",
+    "url": "https://engineering.tamu.edu/electrical/profiles/kumar-suryansh.html",
+    "tags": [
+      "applied_ml",
       "ml_broad"
     ],
     "score": 2.3,
@@ -28804,6 +28846,20 @@
     "note": ""
   },
   {
+    "id": "prof_csr_dimitris_kollias",
+    "name": "Dimitris Kollias",
+    "company": "Queen Mary University of London",
+    "location": "GB",
+    "url": "https://www.seresearch.qmul.ac.uk/cmai/people/dkollias",
+    "tags": [
+      "applied_ml",
+      "ml_broad"
+    ],
+    "score": 1.8,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
     "id": "prof_csr_dustin_wright_0001",
     "name": "Dustin Wright 0001",
     "company": "Aalborg University",
@@ -33378,6 +33434,21 @@
     "url": "https://cse.buffalo.edu/~rohini",
     "tags": [
       "llm_nlp"
+    ],
+    "score": 1.5,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
+    "id": "prof_csr_rui_ning",
+    "name": "Rui Ning",
+    "company": "Old Dominion University",
+    "location": "US",
+    "url": "https://www.lions.odu.edu/~rning",
+    "tags": [
+      "ml_broad",
+      "applied_ml",
+      "ml_systems"
     ],
     "score": 1.5,
     "source": "CSRankings",
@@ -40588,6 +40659,20 @@
     "tags": [
       "llm_nlp",
       "ml_broad"
+    ],
+    "score": 1.1,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
+    "id": "prof_csr_yixuan_he_0001",
+    "name": "Yixuan He 0001",
+    "company": "Arizona State University",
+    "location": "US",
+    "url": "https://sherylhyx.github.io",
+    "tags": [
+      "ml_broad",
+      "applied_ml"
     ],
     "score": 1.1,
     "source": "CSRankings",
@@ -78148,19 +78233,6 @@
     "note": ""
   },
   {
-    "id": "prof_csr_yixuan_he",
-    "name": "Yixuan He",
-    "company": "Arizona State University",
-    "location": "US",
-    "url": "https://sherylhyx.github.io",
-    "tags": [
-      "applied_ml"
-    ],
-    "score": 0.2,
-    "source": "CSRankings",
-    "note": ""
-  },
-  {
     "id": "prof_csr_yizheng_chen_0001",
     "name": "Yizheng Chen 0001",
     "company": "Univ. of Maryland - College Park",
@@ -79885,6 +79957,20 @@
     "url": "https://www.cardiff.ac.uk/people/view/374951-liu-hantao",
     "tags": [
       "ml_broad"
+    ],
+    "score": 0.1,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
+    "id": "prof_csr_hao_zhou_0046",
+    "name": "Hao Zhou 0046",
+    "company": "University of Texas at Dallas",
+    "location": "US",
+    "url": "https://hzhou3.github.io",
+    "tags": [
+      "ml_broad",
+      "applied_ml"
     ],
     "score": 0.1,
     "source": "CSRankings",
@@ -81991,6 +82077,19 @@
     "url": "https://cpsc.yale.edu/people/tesca-fitzgerald",
     "tags": [
       "ml_broad"
+    ],
+    "score": 0.1,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
+    "id": "prof_csr_tianming_zhao_0001",
+    "name": "Tianming Zhao 0001",
+    "company": "University of Dayton",
+    "location": "US",
+    "url": "https://udayton.edu/directory/engineering/computerscience/zhao-tianming.php",
+    "tags": [
+      "applied_ml"
     ],
     "score": 0.1,
     "source": "CSRankings",
