@@ -384,6 +384,12 @@
     "location": "GB"
   },
   {
+    "id": "school_ens_paris_saclay",
+    "name": "ENS Paris-Saclay",
+    "url": "https://www.ens-paris-saclay.fr/en/education/departements/computer-science-department",
+    "location": "FR"
+  },
+  {
     "id": "school_epfl",
     "name": "EPFL",
     "url": "https://www.epfl.ch/schools/ic/",
@@ -402,15 +408,15 @@
     "location": "FR"
   },
   {
-    "id": "school_ecole_normale_superieure",
-    "name": "Ecole Normale Superieure",
-    "url": "https://www.di.ens.fr/",
+    "id": "school_ecole_nationale_d_ingenieurs_de_brest",
+    "name": "Ecole Nationale d'Ingenieurs de Brest",
+    "url": "https://www.enib.fr/recherche-transfert-technologique/labsticc-2/",
     "location": "FR"
   },
   {
-    "id": "school_ecole_normale_superieure_de_cachan",
-    "name": "Ecole Normale Superieure de Cachan",
-    "url": "https://www.lsv.ens-cachan.fr",
+    "id": "school_ecole_normale_superieure",
+    "name": "Ecole Normale Superieure",
+    "url": "https://www.di.ens.fr/",
     "location": "FR"
   },
   {
@@ -460,6 +466,12 @@
     "name": "Fordham University",
     "url": "https://www.fordham.edu/academics/departments/computer-and-information-science/",
     "location": "US"
+  },
+  {
+    "id": "school_free_university_of_bozen_bolzano",
+    "name": "Free University of Bozen-Bolzano",
+    "url": "https://www.unibz.it/en/faculties/engineering/",
+    "location": "IT"
   },
   {
     "id": "school_freie_universitaet_berlin",
@@ -1196,7 +1208,7 @@
   {
     "id": "school_siu_carbondale",
     "name": "SIU Carbondale",
-    "url": "https://www2.cs.siu.edu",
+    "url": "https://soc.siu.edu/",
     "location": "US"
   },
   {
@@ -1234,6 +1246,12 @@
     "name": "Simula UiB",
     "url": "https://www.simula.no/research/projects/simula-uib",
     "location": "NO"
+  },
+  {
+    "id": "school_skoltech",
+    "name": "Skoltech",
+    "url": "https://www.skoltech.ru/en/center/ai",
+    "location": "RU"
   },
   {
     "id": "school_south_dakota_state_university",
@@ -2532,6 +2550,12 @@
     "location": "GB"
   },
   {
+    "id": "school_university_of_st_gallen",
+    "name": "University of St. Gallen",
+    "url": "https://www.unisg.ch/en/university/schools/school-of-computer-science/",
+    "location": "CH"
+  },
+  {
     "id": "school_university_of_strathclyde",
     "name": "University of Strathclyde",
     "url": "https://pureportal.strath.ac.uk",
@@ -2781,6 +2805,12 @@
     "id": "school_universit_paris_dauphine",
     "name": "Université Paris Dauphine",
     "url": "https://www.lamsade.dauphine.fr",
+    "location": "FR"
+  },
+  {
+    "id": "school_universit_paris_saclay",
+    "name": "Université Paris-Saclay",
+    "url": "https://www.universite-paris-saclay.fr/en/graduate-schools/graduate-school-computer-science",
     "location": "FR"
   },
   {

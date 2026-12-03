@@ -26670,9 +26670,9 @@
   {
     "id": "prof_csr_guoyu_lu_0001",
     "name": "Guoyu Lu 0001",
-    "company": "Binghamton University",
+    "company": "Indiana University",
     "location": "US",
-    "url": "https://www.binghamton.edu/computer-science/people/profile.html?id=glu4",
+    "url": "https://luddy.iu.edu/people/lu-guoyu.html",
     "tags": [
       "applied_ml"
     ],
@@ -31346,6 +31346,20 @@
       "applied_ml",
       "ml_broad",
       "llm_nlp"
+    ],
+    "score": 1.6,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
+    "id": "prof_csr_iasonas_kokkinos",
+    "name": "Iasonas Kokkinos",
+    "company": "Imperial College London",
+    "location": "GB",
+    "url": "https://jkokkin.github.io",
+    "tags": [
+      "ml_broad",
+      "applied_ml"
     ],
     "score": 1.6,
     "source": "CSRankings",
@@ -54075,7 +54089,7 @@
   {
     "id": "prof_csr_alain_finkel",
     "name": "Alain Finkel",
-    "company": "Ecole Normale Superieure de Cachan",
+    "company": "ENS Paris-Saclay",
     "location": "FR",
     "url": "http://www.lsv.ens-cachan.fr/~finkel",
     "tags": [
@@ -58984,7 +58998,7 @@
   {
     "id": "prof_csr_st_phane_demri",
     "name": "Stéphane Demri",
-    "company": "Ecole Normale Superieure de Cachan",
+    "company": "ENS Paris-Saclay",
     "location": "FR",
     "url": "http://www.lsv.ens-cachan.fr/~demri",
     "tags": [
@@ -68418,7 +68432,7 @@
     "name": "Yi Fang 0008",
     "company": "Santa Clara University",
     "location": "US",
-    "url": "https://www.scu.edu/engineering/faculty/fang-yi",
+    "url": "https://yi-fang.org",
     "tags": [
       "llm_nlp",
       "applied_ml"
@@ -70793,6 +70807,19 @@
     "url": "http://people.bu.edu/staro",
     "tags": [
       "ml_systems"
+    ],
+    "score": 0.2,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
+    "id": "prof_csr_debasmita_ghose",
+    "name": "Debasmita Ghose",
+    "company": "University of Illinois at Chicago",
+    "location": "US",
+    "url": "https://debasmitaghose.com",
+    "tags": [
+      "llm_nlp"
     ],
     "score": 0.2,
     "source": "CSRankings",
@@ -73460,6 +73487,19 @@
     "company": "University of Amsterdam",
     "location": "NL",
     "url": "https://staff.fnwi.uva.nl/k.simaan",
+    "tags": [
+      "ml_broad"
+    ],
+    "score": 0.2,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
+    "id": "prof_csr_kirill_struminsky",
+    "name": "Kirill Struminsky",
+    "company": "HSE University",
+    "location": "RU",
+    "url": "https://www.hse.ru/en/org/persons/165140955",
     "tags": [
       "ml_broad"
     ],
