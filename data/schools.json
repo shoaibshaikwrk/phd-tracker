@@ -2250,6 +2250,12 @@
     "location": "US"
   },
   {
+    "id": "school_university_of_milano_bicocca",
+    "name": "University of Milano-Bicocca",
+    "url": "https://www.disco.unimib.it/en",
+    "location": "IT"
+  },
+  {
     "id": "school_university_of_minnesota",
     "name": "University of Minnesota",
     "url": "https://cse.umn.edu/cs",
@@ -2397,6 +2403,12 @@
     "id": "school_university_of_padova",
     "name": "University of Padova",
     "url": "https://www.math.unipd.it",
+    "location": "IT"
+  },
+  {
+    "id": "school_university_of_palermo",
+    "name": "University of Palermo",
+    "url": "https://www.unipa.it/dipartimenti/matematicaeinformatica",
     "location": "IT"
   },
   {
@@ -2632,6 +2644,12 @@
     "name": "University of Texas at San Antonio",
     "url": "https://www.cs.utsa.edu",
     "location": "US"
+  },
+  {
+    "id": "school_university_of_tours",
+    "name": "University of Tours",
+    "url": "https://lifat.univ-tours.fr/",
+    "location": "FR"
   },
   {
     "id": "school_university_of_trento",
@@ -2937,6 +2955,12 @@
     "id": "school_yale_university",
     "name": "Yale University",
     "url": "https://cpsc.yale.edu/",
+    "location": "US"
+  },
+  {
+    "id": "school_yeshiva_university",
+    "name": "Yeshiva University",
+    "url": "https://www.yu.edu/katz/computer-science-engineering",
     "location": "US"
   },
   {
