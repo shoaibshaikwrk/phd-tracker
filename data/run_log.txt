@@ -2859,3 +2859,10 @@
 [2026-12-13 10:26:14 UTC] Regenerated tracker page at /home/runner/work/phd-tracker/phd-tracker/docs/index.html (124 total positions, 6102 professors, 496 schools)
 [2026-12-13 10:26:14 UTC] Run complete.
 
+[2026-12-14 05:57:10 UTC] Starting PhD position check run...
+[2026-12-14 05:57:34 UTC] No new positions found this run.
+[2026-12-14 05:57:36 UTC] Wrote 6102 professors to /home/runner/work/phd-tracker/phd-tracker/data/professors.json
+[2026-12-14 05:57:36 UTC] Wrote 496 schools to /home/runner/work/phd-tracker/phd-tracker/data/schools.json
+[2026-12-14 05:57:36 UTC] Regenerated tracker page at /home/runner/work/phd-tracker/phd-tracker/docs/index.html (124 total positions, 6102 professors, 496 schools)
+[2026-12-14 05:57:36 UTC] Run complete.
+
