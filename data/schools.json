@@ -294,6 +294,12 @@
     "location": "US"
   },
   {
+    "id": "school_clermont_auvergne_university",
+    "name": "Clermont Auvergne University",
+    "url": "https://www.isima.fr/en/home/",
+    "location": "FR"
+  },
+  {
     "id": "school_cleveland_state_university",
     "name": "Cleveland State University",
     "url": "https://engineering.csuohio.edu/cs",
