@@ -26331,6 +26331,20 @@
     "note": ""
   },
   {
+    "id": "prof_csr_yucheng_xie",
+    "name": "Yucheng Xie",
+    "company": "Yeshiva University",
+    "location": "US",
+    "url": "https://www.yu.edu/faculty/pages/xie-yucheng",
+    "tags": [
+      "ml_broad",
+      "applied_ml"
+    ],
+    "score": 2.1,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
     "id": "prof_csr_aaron_j_elmore",
     "name": "Aaron J. Elmore",
     "company": "University of Chicago",
@@ -34703,7 +34717,7 @@
     "name": "Nicholas Mattei",
     "company": "Tulane University",
     "location": "US",
-    "url": "http://www2.tulane.edu/sse/cs/faculty/nicholas-mattei.cfm",
+    "url": "https://www.nickmattei.net",
     "tags": [
       "ml_broad",
       "llm_nlp"
@@ -50125,6 +50139,21 @@
     "note": ""
   },
   {
+    "id": "prof_csr_ruofeng_liu",
+    "name": "Ruofeng Liu",
+    "company": "Michigan State University",
+    "location": "US",
+    "url": "https://liux4189.github.io",
+    "tags": [
+      "ml_broad",
+      "applied_ml",
+      "ml_systems"
+    ],
+    "score": 0.7,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
     "id": "prof_csr_russell_webb",
     "name": "Russell Webb",
     "company": "Santa Clara University",
@@ -56072,6 +56101,19 @@
     "url": "https://www.ipvs.uni-stuttgart.de/institute/team/Schwarz-00001",
     "tags": [
       "ml_systems"
+    ],
+    "score": 0.5,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
+    "id": "prof_csr_honggang_wang_0001",
+    "name": "Honggang Wang 0001",
+    "company": "Yeshiva University",
+    "location": "US",
+    "url": "https://www.yu.edu/katz/faculty/honggang-wang",
+    "tags": [
+      "applied_ml"
     ],
     "score": 0.5,
     "source": "CSRankings",
@@ -66194,7 +66236,7 @@
     "name": "Michael Greenberg 0002",
     "company": "Stevens Institute of Technology",
     "location": "US",
-    "url": "https://mgree.github.io",
+    "url": "https://greenberg.science",
     "tags": [
       "ml_systems"
     ],
@@ -67799,6 +67841,19 @@
     "tags": [
       "ml_systems",
       "llm_nlp"
+    ],
+    "score": 0.3,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
+    "id": "prof_csr_tam_v_nguyen_0002",
+    "name": "Tam V. Nguyen 0002",
+    "company": "University of Dayton",
+    "location": "US",
+    "url": "https://sites.google.com/site/vantam/home",
+    "tags": [
+      "ml_broad"
     ],
     "score": 0.3,
     "source": "CSRankings",
@@ -72291,6 +72346,19 @@
     "url": "https://www.cs.umd.edu/people/imiers",
     "tags": [
       "ml_broad"
+    ],
+    "score": 0.2,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
+    "id": "prof_csr_iddo_drori",
+    "name": "Iddo Drori",
+    "company": "Yeshiva University",
+    "location": "US",
+    "url": "https://www.yu.edu/katz/faculty/iddo.drori",
+    "tags": [
+      "applied_ml"
     ],
     "score": 0.2,
     "source": "CSRankings",
@@ -82701,6 +82769,19 @@
     "company": "University of Houston",
     "location": "US",
     "url": "http://www2.egr.uh.edu/~zhan2",
+    "tags": [
+      "ml_broad"
+    ],
+    "score": 0.1,
+    "source": "CSRankings",
+    "note": ""
+  },
+  {
+    "id": "prof_csr_zishen_wan",
+    "name": "Zishen Wan",
+    "company": "Columbia University",
+    "location": "US",
+    "url": "https://zishenwan.github.io",
     "tags": [
       "ml_broad"
     ],
